@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ChessMaster</title><link rel="stylesheet" href="style.css"></head><body>
+<header><a href="#home" class="logo"><span>♞</span>ChessMaster</a><nav><a href="#home">Home</a><a href="#analysis">Analysis</a><a href="#lessons">Lessons</a></nav></header>
+<main>
+<section id="home">
+ <div><h1>Understand Every Move.</h1><p class="sub">Free game analysis with Stockfish, explained in plain language. No account needed.</p></div>
+ <div id="drop"><textarea id="pgn" rows="9" aria-label="PGN" placeholder="Drop a .pgn file here, or paste your game:&#10;1. e4 e5 2. Qh5 Nc6 3. Bc4 Nf6 4. Qxf7#"></textarea>
+ <div class="row"><button id="go" class="primary">Analyze Your Game</button><label class="btn">Choose file<input id="file" type="file" accept=".pgn,.txt" hidden></label></div><p id="err" role="alert"></p></div>
+</section>
+<section id="analysis">
+ <div><div id="board"></div>
+  <div class="row"><button data-go="0" aria-label="First">⏮</button><button id="prev" aria-label="Previous">◀</button><button id="next" aria-label="Next">▶</button><button data-go="end" aria-label="Last">⏭</button><button id="flip">Flip</button><button id="back" hidden>Back to game</button></div>
+  <p id="live">Load a game from the home page, or move pieces to explore.</p></div>
+ <aside><progress id="bar" max="1" value="0" hidden></progress><p id="status" role="status"></p>
+  <svg id="graph" viewBox="0 0 100 40" preserveAspectRatio="none" aria-label="Evaluation graph"></svg>
+  <div id="moves"></div><p id="verdict"></p><button id="explain" class="primary" hidden>Explain this move</button><p id="coach"></p></aside>
+</section>
+<section id="lessons"></section>
+</main><script type="module" src="app.js"></script></body></html>

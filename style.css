@@ -1,0 +1,17 @@
+:root{--bg:#0d100f;--panel:#171c1a;--line:#2a322e;--text:#edf2ef;--mute:#98a59e;--green:#5fbf8a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 system-ui,sans-serif}
+header,main{max-width:1150px;margin:auto;padding:18px}header,nav,.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}header{justify-content:space-between;border-bottom:1px solid var(--line)}
+a{color:var(--mute);text-decoration:none}a:hover{color:var(--text)}.logo{font-weight:700;font-size:1.25rem;color:var(--text)}.logo span{color:var(--green);font-size:1.8rem;margin-right:6px}
+h1{font:600 clamp(2.6rem,6vw,4.6rem)/1.05 Georgia,serif;margin:0 0 16px}.sub{color:var(--mute);max-width:36ch}
+section{display:none;animation:in .25s}section.on{display:grid;gap:36px}@keyframes in{from{opacity:0}}
+#home.on{grid-template-columns:1fr 1fr;align-items:center;min-height:70vh}#analysis.on{grid-template-columns:minmax(0,560px) minmax(0,1fr)}#lessons.on{grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+#drop{border:1px dashed var(--line);border-radius:14px;padding:16px;background:var(--panel)}#drop.over{border-color:var(--green)}
+textarea{width:100%;background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:12px;font:inherit}
+button,.btn{background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:10px 16px;font:inherit;cursor:pointer}button:hover{border-color:var(--green)}.primary{background:var(--green);color:#08110c;font-weight:600}
+[hidden]{display:none!important}#err{color:#ff8d85}.row{margin-top:12px}
+.board{display:grid;grid-template-columns:repeat(8,1fr);width:100%;max-width:560px;aspect-ratio:1;border-radius:6px;overflow:hidden;container-type:inline-size}
+.board button{border:0;border-radius:0;padding:0;font:10cqw/1 "Segoe UI Symbol",serif;background:#d9e0d7;aspect-ratio:1;min-width:0}.board .d{background:#53785f}.board .w{color:#fff;text-shadow:0 0 2px #000,0 1px 3px #000}.board .b{color:#111}.board .sel,.board .last{box-shadow:inset 0 0 0 4px #e5c65a}
+#graph{width:100%;height:110px;background:var(--panel);border-radius:8px;cursor:pointer}progress{width:100%;accent-color:var(--green)}
+#moves{display:grid;grid-template-columns:1fr 1fr;gap:4px;max-height:260px;overflow:auto}#moves button{text-align:left;padding:5px 10px}#moves .on{border-color:var(--green)}#coach{white-space:pre-wrap}
+.Brilliant{color:#4fd8d0}.Best{color:var(--green)}.Good{color:var(--text)}.Inaccuracy{color:#e5c65a}.Mistake{color:#f09a52}.Blunder{color:#f26b62}
+@media(max-width:800px){#home.on,#analysis.on{grid-template-columns:minmax(0,1fr)}}@media(prefers-reduced-motion:reduce){section{animation:none}}
